@@ -1,0 +1,1 @@
+{"name":"autonexa-server","private":true,"type":"module","engines":{"node":">=22.13"},"dependencies":{"nodemailer":"10.6.6"}}
